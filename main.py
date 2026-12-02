@@ -13,7 +13,6 @@ SIZES = (20000, 40000, 80000)
 
 
 def show_menu():
-    """Có sẵn. In menu chính."""
     print()
     print("===== CIRCLE K LÊ LỢI - SỔ QUỸ TRONG CA =====")
     print("1. Xem sổ quỹ")
