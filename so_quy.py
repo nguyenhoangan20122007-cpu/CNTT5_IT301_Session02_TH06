@@ -10,17 +10,14 @@ SAMPLE_BOOK = [
 
 
 def make_book():
-    """Có sẵn. Trả về bản sao sổ quỹ mẫu."""
     return [tx[:] for tx in SAMPLE_BOOK]
 
 
 def make_big_book(n):
-    """Có sẵn. Sổ quỹ giả lập n giao dịch dùng để đo hiệu năng."""
     return [[f"GD{k + 1:03d}", "THU" if k % 3 else "CHI", 1000 + k % 7 * 500] for k in range(n)]
 
 
 def money(amount):
-    """Có sẵn. 3150000 -> "3.150.000đ"."""
     return f"{amount:,}".replace(",", ".") + "đ"
 
 
